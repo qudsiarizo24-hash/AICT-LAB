@@ -1,0 +1,188 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0a1626; /* dark navy */
+  color: #d6e4ff; /* soft light blue */
+}
+
+/* ================= HEADER ================= */
+header {
+  background: linear-gradient(135deg, #0d1e33, #132b4d);
+  padding: 45px 20px;
+  text-align: center;
+  border-bottom-left-radius: 45px;
+  border-bottom-right-radius: 45px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+header h1 {
+  color: #eaf3ff;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow: 0 0 18px #7ab7ff;
+}
+
+/* ================= NAVIGATION ================= */
+nav {
+  padding: 20px;
+  text-align: center;
+  background: rgba(13, 26, 46, 0.65);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+  border-bottom: 2px solid #1f3a60;
+}
+
+nav a {
+  color: #a8c7ff;
+  margin: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background: rgba(40, 70, 120, 0.45);
+  color: #ffffff;
+  box-shadow: 0 0 15px #3f6db5;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 85%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: rgba(19, 33, 56, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 35px;
+  margin-bottom: 35px;
+  border-radius: 25px;
+  border: 2px solid #2d4b78;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  animation: fadeUp 0.7s ease;
+}
+
+.card h2 {
+  margin-bottom: 18px;
+  font-size: 28px;
+  color: #84a8ff;
+  text-shadow: 0 0 8px #4169b2;
+  font-weight: 700;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= LIST ================= */
+ul li {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #c7d8ff;
+}
+
+/* ================= GALLERY ================= */
+.gallery-img {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 22px;
+  margin: 12px;
+  border: 3px solid #375a8f;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+  transition: 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.06) rotate(1deg);
+  box-shadow: 0 12px 35px rgba(78, 120, 188, 0.8);
+}
+
+/* ================= CONTACT FORM ================= */
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0 20px;
+  border: 2px solid #365b91;
+  border-radius: 14px;
+  font-size: 17px;
+  background: rgba(24, 41, 70, 0.65);
+  color: #d9e8ff;
+  backdrop-filter: blur(4px);
+  transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6ea2ff;
+  box-shadow: 0 0 12px #6ea2ff;
+}
+
+/* ================= BUTTON ================= */
+button {
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #22406b, #102849);
+  color: white;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 20px rgba(15, 30, 50, 0.7);
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(40, 80, 135, 0.8);
+  background: linear-gradient(135deg, #2f5386, #1b335a);
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  text-align: center;
+  background: rgba(20, 36, 60, 0.7);
+  padding: 45px;
+  border-radius: 30px;
+  border: 2px solid #2a4f81;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  margin-top: 40px;
+  backdrop-filter: blur(12px);
+}
+
+.hero h2 {
+  font-size: 32px;
+  color: #90b4ff;
+  text-shadow: 0 0 12px #4f76c1;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #c7d8ff;
+}
